@@ -2,7 +2,7 @@
 
 **Free, professional MQL5 tools for MetaTrader 5** - part of the Quantum Forex Engine (QNE) product family.
 
-A collection of 30 lightweight, read-first utilities that solve everyday trading problems: sizing, sessions, spreads, levels, exports and chart utilities. Every tool is **permanently free**, has **no expiration**, **no external licenses**, **no intrusive advertising** and **never opens, closes or modifies trades**.
+A collection of 30 lightweight, read-first utilities that solve everyday trading problems: sizing, sessions, spreads, levels, exports, chart utilities and detectors. Every tool is **permanently free**, has **no expiration**, **no external licenses**, **no intrusive advertising** and **never opens, closes or modifies trades**.
 
 > Es la linea gratuita de captacion de la familia QNE. No incluye los motores cuantitativos, las fuerzas cuanticas ni la tecnologia de los productos premium (QNE Professional / Quantum / Integrated).
 
@@ -35,7 +35,8 @@ Free-MQL5/
 |-- LICENSE
 |-- docs/
 |   |-- BUILD.md          How to compile to EX5 in MetaEditor
-|   `-- PRODUCTS.md       One-page spec sheet for all 30 tools
+|   |-- PRODUCTS.md       One-page spec sheet for all 30 tools
+|   `-- ROADMAP-200.md    Idea bank and rules to reach 200 free tools
 |-- Include/QNE/
 |   `-- QNEPanel.mqh      Shared panel framework (dark UI, buttons, labels)
 |-- Indicators/QNE/       Chart-window tools (indicators)
@@ -44,23 +45,23 @@ Free-MQL5/
 
 ## The 30 tools
 
-### Week 1 - Essentials
+### Essentials (01-09)
 
-| Day | Product | Type | Function |
+| # | Product | Type | Function |
 |---|---|---|---|
 | 01 | QNE Position Size Calculator | EA (read-only) | Lot size from capital, risk % and stop distance |
 | 02 | QNE Trading Session Clock | Indicator | Sydney / Tokyo / London / New York + server time |
-| 03 | QNE Candle Countdown | Indicator | Time left until bar close, single & multi-timeframe |
+| 03 | QNE Candle Countdown | Indicator | Time left until bar close |
 | 04 | QNE Spread Monitor | Indicator | Current / average / maximum spread |
-| 05 | QNE Risk Reward Calculator | Indicator | Risk, reward and R:R from draggable chart lines |
+| 05 | QNE Risk Reward Calculator | Indicator | Risk, reward and R:R from chart prices |
 | 06 | QNE Account Snapshot | EA (read-only) | Balance, equity, margin, exposure |
 | 07 | QNE Price Alert Panel | EA (read-only) | Local price level alerts (Alert popup only) |
 | 08 | QNE Pip Value Calculator | Indicator | Monetary value of pip / tick per symbol |
 | 09 | QNE Margin Calculator | Indicator | Required margin for volume and price |
 
-### Week 2 - Chart basics
+### Chart levels and market info (10-18)
 
-| Day | Product | Type | Function |
+| # | Product | Type | Function |
 |---|---|---|---|
 | 10 | QNE Previous High Low | Indicator | Previous day / week / month high & low levels |
 | 11 | QNE Daily Open Line | Indicator | Daily open price line + distance |
@@ -68,33 +69,33 @@ Free-MQL5/
 | 13 | QNE Candle Size Meter | Indicator | Candle range, body and ATR ratio |
 | 14 | QNE Bid Ask Lines | Indicator | Live bid / ask lines + spread tag |
 | 15 | QNE ATR Display | Indicator | ATR per timeframe, in price and pips |
-| 16 | QNE Daily Range Display | Indicator | Today's range vs average daily range |
-| 17 | QNE Swap Rates Viewer | Indicator | Swap long / short and rollover cost |
-| 18 | QNE Symbol Specifications | Indicator | Tick size, tick value, volume limits, margin, stops level |
-| 19 | QNE Profit Loss Calculator | Indicator | Simulated P/L for lots and pips |
+| 16 | QNE Daily Range Display | Indicator | Today's range vs previous day vs 20-day average |
+| 17 | QNE Swap Rates Viewer | EA (read-only) | Swap long / short, nightly cost and triple-swap day |
+| 18 | QNE Symbol Specifications | EA (read-only) | Contract size, lot limits, stop levels, margin per lot |
 
-### Week 3 - Market info
+### Trade analysis and exports (19-20, 22, 28)
 
-| Day | Product | Type | Function |
+| # | Product | Type | Function |
 |---|---|---|---|
-| 20 | QNE ATR Volatility Meter | Indicator | ATR-based relative volatility meter |
-| 21 | QNE Connection Monitor | Indicator | Connection, ping and quote age status |
+| 19 | QNE Trade History Exporter | EA (read-only) | Export closed deals (7d/30d/1y) to CSV |
+| 20 | QNE Floating P/L Calculator | EA (read-only) | Open positions: lots, floating P/L, average pips, margin |
+| 22 | QNE Candle Data Export | EA (read-only) | Export OHLCV candles of the current timeframe to CSV |
+| 28 | QNE MarketWatch Snapshot | EA (read-only) | Scans Market Watch and ranks symbols by spread |
 
-### Week 4 - Data, exports and workflow
+### Workflow and chart care (21-30)
 
-| Day | Product | Type | Function |
+| # | Product | Type | Function |
 |---|---|---|---|
-| 22 | QNE Trade History Exporter | EA (read-only) | Export deal history to CSV |
-| 23 | QNE Candle Data Exporter | EA (read-only) | Export OHLCV bars to CSV |
-| 24 | QNE Trading Checklist | EA (read-only) | Personal pre-trade checklist panel |
-| 25 | QNE Chart Screenshot Tool | Indicator | One-click PNG screenshots of the chart |
-| 26 | QNE Chart Notes | Indicator | Persistent text notes on the chart |
-| 27 | QNE Chart Theme Manager | Indicator | One-click chart color themes |
-| 28 | QNE Multi-Chart Synchronizer | EA (read-only) | Apply a timeframe to all open charts |
-| 29 | QNE Timeframe Quick Switch | EA (read-only) | Button row to switch timeframes |
-| 30 | QNE Symbol Quick Switch | EA (read-only) | Button row for favorite symbols |
+| 21 | QNE Trading Checklist | EA (interactive, no trading) | 5-point pre-trade checklist with READY flag |
+| 23 | QNE Chart Notes | EA (utility) | Persistent sticky notes on the chart |
+| 24 | QNE Chart Theme Manager | EA (cosmetics) | One-click chart color themes (QNE Dark, Paper...) |
+| 25 | QNE Timeframe Switch | EA (navigation) | Button row to switch timeframes |
+| 26 | QNE Symbol Favorites | EA (navigation) | Button grid to switch favorite symbols |
+| 27 | QNE Connection Monitor | EA (read-only) | Connection, ping, AutoTrading flag, drop counter |
+| 29 | QNE Object Manager | EA (chart care) | Counts chart objects by type and bulk-cleans drawings |
+| 30 | QNE Chart Screenshot | EA (utility) | One-click PNG screenshots saved to MQL5/Files |
 
-See `docs/PRODUCTS.md` for the full specification of every tool (inputs, math, limitations).
+See `docs/PRODUCTS.md` for the tool specs and `docs/ROADMAP-200.md` for the plan to expand this library to 200 free tools.
 
 ## Installation
 
