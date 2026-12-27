@@ -2,7 +2,7 @@
 
 **Free, professional MQL5 tools for MetaTrader 5** - part of the Quantum Forex Engine (QNE) product family.
 
-A collection of 30 lightweight, read-first utilities that solve everyday trading problems: sizing, sessions, spreads, levels, exports, chart utilities and detectors. Every tool is **permanently free**, has **no expiration**, **no external licenses**, **no intrusive advertising** and **never opens, closes or modifies trades**.
+A collection of 60 lightweight, read-first utilities that solve everyday trading problems: sizing, sessions, spreads, levels, exports, chart utilities, detectors and visualization. Every tool is **permanently free**, has **no expiration**, **no external licenses**, **no intrusive advertising** and **never opens, closes or modifies trades**.
 
 > Es la linea gratuita de captacion de la familia QNE. No incluye los motores cuantitativos, las fuerzas cuanticas ni la tecnologia de los productos premium (QNE Professional / Quantum / Integrated).
 
@@ -35,7 +35,7 @@ Free-MQL5/
 |-- LICENSE
 |-- docs/
 |   |-- BUILD.md          How to compile to EX5 in MetaEditor
-|   |-- PRODUCTS.md       One-page spec sheet for all 30 tools
+|   |-- PRODUCTS.md       One-page spec sheet for all 60 tools
 |   `-- ROADMAP-200.md    Idea bank and rules to reach 200 free tools
 |-- Include/QNE/
 |   `-- QNEPanel.mqh      Shared panel framework (dark UI, buttons, labels)
@@ -43,7 +43,7 @@ Free-MQL5/
 `-- Experts/QNE/          Read-only account & data utilities (EAs, no trading)
 ```
 
-## The 30 tools
+## The 60 tools
 
 ### Essentials (01-09)
 
@@ -94,6 +94,66 @@ Free-MQL5/
 | 27 | QNE Connection Monitor | EA (read-only) | Connection, ping, AutoTrading flag, drop counter |
 | 29 | QNE Object Manager | EA (chart care) | Counts chart objects by type and bulk-cleans drawings |
 | 30 | QNE Chart Screenshot | EA (utility) | One-click PNG screenshots saved to MQL5/Files |
+
+### Scanners and panels (31-35)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 31 | QNE Volatility Scanner | EA (read-only) | Ranks symbols by today's range vs 5-day average |
+| 32 | QNE Session Overlap Timer | EA (read-only) | Session board + countdown to London-NY overlap |
+| 33 | QNE Lot Converter | EA (read-only) | Lots from risk % for four preset risk buttons |
+| 34 | QNE Symbol Correlation Meter | EA (read-only) | Pearson correlation vs a second symbol |
+| 35 | QNE Pivot Points Panel | EA (read-only) | Classic / Fibonacci daily pivots with distances |
+
+### Chart depth (36-40)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 36 | QNE Monthly Open Line | Indicator | Monthly open line + pip distance |
+| 37 | QNE Volume Profile Lite | Indicator | Tick-volume histogram with POC line |
+| 38 | QNE Candle Pattern Finder | Indicator | Engulfing, pin bar and doji markers |
+| 39 | QNE High Volume Alert | Indicator | Alert on volume spikes vs rolling average |
+| 40 | QNE Gap Detector | Indicator | Daily gaps with statistics |
+
+### Market telemetry (41-45)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 41 | QNE Spread History | Indicator | Spread sampled into 24 hourly buckets + CSV export |
+| 42 | QNE Trend Slope Meter | Indicator | ATR-normalized MA slope with trend verdict |
+| 43 | QNE Swing High Low | Indicator | Swing highs/lows as dots with price labels |
+| 44 | QNE Currency Strength Lite | Indicator | Daily % change per currency, strongest first |
+| 45 | QNE Big Move Alert | Indicator | Alert when a bar range exceeds X x ATR |
+
+### Session and risk panels (46-50)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 46 | QNE Trade Session Stats | EA (read-only) | Bar count and range stats per session |
+| 47 | QNE History Equity Sketch | EA (read-only) | Daily net P/L mini bar chart from closed deals |
+| 48 | QNE Broker Time Mirror | EA (read-only) | Server clock vs expected GMT clock, drift verdict |
+| 49 | QNE Risk Limits Panel | EA (read-only) | Usage bars for positions, lots and daily loss limits |
+| 50 | QNE Symbol Health Check | EA (read-only) | Six broker configuration sanity checks |
+
+### Detectors (51-55)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 51 | QNE Fresh High Low Scanner | EA (read-only) | Lists Market Watch symbols making N-day highs/lows |
+| 52 | QNE Range Breakout Detector | Indicator | Session range box + breakout arrows on close |
+| 53 | QNE Stagnation Detector | Indicator | Flags NR bars and low ATR-ratio consolidation |
+| 54 | QNE Divergence Spotter | Indicator | Classic RSI divergence lines and labels |
+| 55 | QNE MTF Signal Board | EA (read-only) | MA-based trend direction board across 6 timeframes |
+
+### Chart visualization (56-60)
+
+| # | Product | Type | Function |
+|---|---|---|---|
+| 56 | QNE Fibonacci Auto | Indicator | Auto retracement levels from the last major swing |
+| 57 | QNE Auto Trend Lines | Indicator | Trend lines built from recent swing pivots |
+| 58 | QNE Grid Overlay | Indicator | Percentage grid from daily open or current price |
+| 59 | QNE Session VWAP | Indicator | Tick-volume weighted session VWAP line |
+| 60 | QNE Zone Highlighter | Indicator | Supply / demand zones from strong candles with follow-through |
 
 See `docs/PRODUCTS.md` for the tool specs and `docs/ROADMAP-200.md` for the plan to expand this library to 200 free tools.
 
