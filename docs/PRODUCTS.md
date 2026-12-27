@@ -34,6 +34,26 @@ All tools share the visual framework `Include/QNE/QNEPanel.mqh` (dark background
 | 28 | QNE Multi-Chart Synchronizer | EA | Buttons apply a timeframe (M5..H4) to all open charts via `ChartSetSymbolPeriod`. | Symbol per chart stays unchanged | Only timeframes are synced; heavy on many open charts |
 | 29 | QNE Timeframe Quick Switch | EA | Row of buttons M1..MN1 that switch the current chart timeframe. | Button size | Standard chart switch, nothing custom |
 | 30 | QNE Symbol Quick Switch | EA | Buttons for favorite symbols (comma-separated input) that switch the current chart symbol. | Favorite symbols list | Symbols must exist on the broker |
+| 31 | QNE Volatility Scanner | EA | Ranks a user symbol list by today's D1 range in pips vs the 5-day average; rows colored hot/normal/quiet by ratio. | Symbol list, refresh seconds | Descriptive scanner; D1 history needed per symbol |
+| 32 | QNE Session Overlap Timer | EA | Sydney/Tokyo/London/New York open-closed board from UTC hours; HH:MM:SS countdown to the next London-NY overlap. | Session UTC hours | DST adjusted manually; countdown based on TimeGMT |
+| 33 | QNE Lot Converter | EA | `lots = equity * risk% / (pips * pip_value)` for four preset risk buttons (0.25-2%), clamped to volume step. | Stop pips | Calculation only; pip value from broker tick value |
+| 34 | QNE Symbol Correlation Meter | EA | Pearson r of closes between the chart symbol and a second symbol over a 50/100/200 bar lookback. | Second symbol, lookback | Same-timeframe closes; both symbols must be quoted |
+| 35 | QNE Pivot Points Panel | EA | Classic or Fibonacci daily pivots from the previous D1 bar with signed pip distance per level; nearest level highlighted. | Mode toggle | Panel only, does not draw levels; needs D1 history |
+| 36 | QNE Monthly Open Line | Indicator | Dotted cyan line at the current month open (MN1 bar 0) with a live pip distance label. | Show pips | One symbol per chart; needs MN1 history |
+| 37 | QNE Volume Profile Lite | Indicator | Tick-volume histogram over N bars split into M price buckets; POC bucket and dashed POC line highlighted. | Bars, buckets | Tick volume approximation; rebuilt on each new bar |
+| 38 | QNE Candle Pattern Finder | Indicator | Marks engulfing (BU/BE), pin bars and dojis on closed bars with per-pattern counters. | Scan bars, wick ratio | Simple textbook patterns; markers only, not a strategy |
+| 39 | QNE High Volume Alert | Indicator | Alert + arrow when a closed bar's tick volume exceeds X times the rolling average of the previous bars. | Avg bars, multiplier | Tick volume; one alert per bar |
+| 40 | QNE Gap Detector | Indicator | Marks D1 open-vs-prior-close gaps above a pip threshold; largest/average/last gap statistics. | Min gap pips, days back | Weekend/session gaps on D1 only |
+| 41 | QNE Spread History | Indicator | Samples spread per tick into 24 hourly buckets; shows hour and all-time avg/max; exports hour/avg/max/samples CSV. | None | Statistics only since load; resets on reload |
+| 42 | QNE Trend Slope Meter | Indicator | SMA slope in pips per bar over N bars, ATR-normalized, with UP TREND / DOWN TREND / FLAT verdict. | MA period, slope bars | Descriptive trend metric |
+| 43 | QNE Swing High Low | Indicator | Strength-N swing highs/lows drawn as dots with price labels; last swing range in pips. | Swings kept, strength | Rescans a 300-bar window on each new bar |
+| 44 | QNE Currency Strength Lite | Indicator | D1 % change per currency from a USD-pair list; USD averaged from all pair legs; sorted strongest first. | Pair list, lookback | Lite model: one pair per currency, not the full 28-pair matrix |
+| 45 | QNE Big Move Alert | Indicator | Alert + yellow star when a closed bar range >= X x ATR; hot-bar count inside a lookback window. | ATR period, multiplier | Live markers only, history not rescanned |
+| 46 | QNE Trade Session Stats | EA | Per-session H1 bar count, average and max range from the last N days (UTC windows). | Session UTC hours, days back | H1 approximation; overlapping hours counted in both sessions |
+| 47 | QNE History Equity Sketch | EA | Daily net P/L mini bar chart (profit+swap+commission) from closed deals; best/worst day and green-day count. | Days back | Closed deals only; manual REFRESH button |
+| 48 | QNE Broker Time Mirror | EA | Server clock vs expected `TimeGMT + offset` clock every second; drift verdict SYNCED / MINOR DRIFT / SKEWED. | Broker GMT offset | Drift verdict depends on the offset input accuracy |
+| 49 | QNE Risk Limits Panel | EA | Usage bars for open positions, total lots and daily loss (floating + realized) against user limits. | Limits | Monitoring only; blocks nothing |
+| 50 | QNE Symbol Health Check | EA | Six read-only checks: trade mode, quotes, spread, stops level, freeze level, volume step sanity; PASS/WARN/FAIL rows. | Max spread pips | Reflects broker configuration at run time |
 
 ## Shared acceptance criteria (every tool)
 
