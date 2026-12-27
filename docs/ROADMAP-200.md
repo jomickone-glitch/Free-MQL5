@@ -4,7 +4,7 @@ All tools are **read-only** or **chart cosmetics**: they never call `OrderSend`,
 modify positions, and never leak the proprietary QNE engines (quantum forces,
 proprietary math). Every tool is unique to avoid duplicate-rejection on any platform.
 
-Status: **60 tools shipped** (tools 01-60). This roadmap holds the idea bank for the
+Status: **41 tools in this repository** (tools 01-60; 19 moved to a private catalog). This roadmap holds the idea bank for the
 next batches. Rule of thumb: ship 5-15 tools per batch, grouped by category.
 
 ---
@@ -48,41 +48,22 @@ next batches. Rule of thumb: ship 5-15 tools per batch, grouped by category.
 
 | # | Tool | Type |
 |---|------|------|
-| 31 | Volatility Scanner | EA (detector) |
 | 32 | Session Overlap Timer | EA (monitor) |
 | 33 | Lot Converter | EA (calculator) |
-| 34 | Symbol Correlation Meter | EA (detector) |
 | 35 | Pivot Points Panel | EA (calculator) |
 | 36 | Monthly Open Line | Indicator (levels) |
-| 37 | Volume Profile Lite | Indicator (visualization) |
-| 38 | Candle Pattern Finder | Indicator (detector) |
 | 39 | High Volume Alert | Indicator (detector) |
 | 40 | Gap Detector | Indicator (detector) |
 | 41 | Spread History | Indicator (monitor) |
-| 42 | Trend Slope Meter | Indicator (monitor) |
-| 43 | Swing High Low | Indicator (levels) |
-| 44 | Currency Strength Lite | Indicator (monitor) |
 | 45 | Big Move Alert | Indicator (detector) |
-| 46 | Trade Session Stats | EA (monitor) |
-| 47 | History Equity Sketch | EA (visualization) |
 | 48 | Broker Time Mirror | EA (monitor) |
-| 49 | Risk Limits Panel | EA (monitor) |
 | 50 | Symbol Health Check | EA (detector) |
 
 ## Shipped batch 20 (51-60)
 
 | # | Tool | Type |
 |---|------|------|
-| 51 | Fresh High Low Scanner | EA (detector) |
-| 52 | Range Breakout Detector | Indicator (detector) |
-| 53 | Stagnation Detector | Indicator (detector) |
-| 54 | Divergence Spotter | Indicator (detector) |
-| 55 | MTF Signal Board | EA (monitor) |
-| 56 | Fibonacci Auto | Indicator (visualization) |
-| 57 | Auto Trend Lines | Indicator (visualization) |
 | 58 | Grid Overlay | Indicator (visualization) |
-| 59 | Session VWAP | Indicator (visualization) |
-| 60 | Zone Highlighter | Indicator (visualization) |
 
 ---
 
