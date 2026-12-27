@@ -4,8 +4,8 @@ All tools are **read-only** or **chart cosmetics**: they never call `OrderSend`,
 modify positions, and never leak the proprietary QNE engines (quantum forces,
 proprietary math). Every tool is unique to avoid duplicate-rejection on any platform.
 
-Status: **30 tools shipped** (tools 01-30). This roadmap holds the idea bank for the
-next batches. Rule of thumb: ship 15-30 tools per batch, grouped by category.
+Status: **60 tools shipped** (tools 01-60). This roadmap holds the idea bank for the
+next batches. Rule of thumb: ship 5-15 tools per batch, grouped by category.
 
 ---
 
@@ -44,38 +44,84 @@ next batches. Rule of thumb: ship 15-30 tools per batch, grouped by category.
 | 29 | Object Manager | EA (chart care) |
 | 30 | MarketWatch Snapshot | EA (detector) |
 
+## Shipped batches 16-19 (31-50)
+
+| # | Tool | Type |
+|---|------|------|
+| 31 | Volatility Scanner | EA (detector) |
+| 32 | Session Overlap Timer | EA (monitor) |
+| 33 | Lot Converter | EA (calculator) |
+| 34 | Symbol Correlation Meter | EA (detector) |
+| 35 | Pivot Points Panel | EA (calculator) |
+| 36 | Monthly Open Line | Indicator (levels) |
+| 37 | Volume Profile Lite | Indicator (visualization) |
+| 38 | Candle Pattern Finder | Indicator (detector) |
+| 39 | High Volume Alert | Indicator (detector) |
+| 40 | Gap Detector | Indicator (detector) |
+| 41 | Spread History | Indicator (monitor) |
+| 42 | Trend Slope Meter | Indicator (monitor) |
+| 43 | Swing High Low | Indicator (levels) |
+| 44 | Currency Strength Lite | Indicator (monitor) |
+| 45 | Big Move Alert | Indicator (detector) |
+| 46 | Trade Session Stats | EA (monitor) |
+| 47 | History Equity Sketch | EA (visualization) |
+| 48 | Broker Time Mirror | EA (monitor) |
+| 49 | Risk Limits Panel | EA (monitor) |
+| 50 | Symbol Health Check | EA (detector) |
+
+## Shipped batch 20 (51-60)
+
+| # | Tool | Type |
+|---|------|------|
+| 51 | Fresh High Low Scanner | EA (detector) |
+| 52 | Range Breakout Detector | Indicator (detector) |
+| 53 | Stagnation Detector | Indicator (detector) |
+| 54 | Divergence Spotter | Indicator (detector) |
+| 55 | MTF Signal Board | EA (monitor) |
+| 56 | Fibonacci Auto | Indicator (visualization) |
+| 57 | Auto Trend Lines | Indicator (visualization) |
+| 58 | Grid Overlay | Indicator (visualization) |
+| 59 | Session VWAP | Indicator (visualization) |
+| 60 | Zone Highlighter | Indicator (visualization) |
+
 ---
 
-## Idea bank for the next 170 tools
+## Idea bank for the next 140 tools (tools 61-200)
 
-### A. Detectors (high demand, read-only) - target 40
+Items already shipped are crossed off the original bank. Covered so far:
+divergence radar, Asian range box, grid overlay generator, doji/engulfing/pin
+bar radar (pattern finder), volatility spike (big move alert), volume spike
+(high volume alert), gap detector, currency strength snapshot, symbol
+correlation table, cross-timeframe trend table (MTF board), Fibonacci
+retracement helper, trend line touch counter (auto trend lines), session
+high/low detector (fresh high/low scanner), range expansion detector
+(stagnation detector).
 
-Volatility spike detector, Volume spike detector, Gap detector, News blackout
-window detector, Session high/low detector, Trend strength via ADX display,
-Overbought/oversold scanner (RSI display), Divergence radar (visual only),
+### A. Detectors - target 40
+
+News blackout window detector, Trend strength via ADX display,
+Overbought/oversold scanner (RSI display),
 Support/resistance proximity radar, Liquidity sweep marker (visual),
-Asian range box, London breakout box, NY range box, Weekend gap mapper,
-Spread widening alert, Ping/latency graph, Fractal cluster detector, Doji radar,
-Engulfing radar, Pin bar radar, Inside bar radar, Three-candle momentum radar,
-Range expansion detector, Candle exhaustion wick meter, Consecutive candle
-streak counter, Equal highs/equal lows marker, Double top/bottom visual radar,
-Breakout retest marker, Higher-highs/lower-lows structure labels, Trend line
-touch counter, Pivot proximity meter, Fibonacci confluence detector, Moving
-average alignment scanner, Cross-timeframe trend table, Currency strength
-snapshot (raw % change, no proprietary math), Symbol correlation table
-(price-based), Correlation heatmap (price-based), Holiday/half-day calendar
-note panel, Server time vs local time offset panel, DST shift advisor.
+London breakout box, NY range box, Weekend gap mapper,
+Spread widening alert, Ping/latency graph, Fractal cluster detector,
+Inside bar radar, Three-candle momentum radar,
+Candle exhaustion wick meter, Consecutive candle streak counter,
+Equal highs/equal lows marker, Double top/bottom visual radar,
+Breakout retest marker, Higher-highs/lower-lows structure labels,
+Pivot proximity meter, Fibonacci confluence detector, Moving
+average alignment scanner, Correlation heatmap (price-based), Holiday/half-day
+calendar note panel, Server time vs local time offset panel, DST shift advisor.
 
 ### B. Monitoring panels (live info) - target 40
 
 Open positions table, Pending orders table, Closed deals today, Daily P/L
 tracker, Weekly P/L tracker, Monthly P/L tracker, Win-rate snapshot,
-Profit-factor snapshot, Best/worst pair of the day, Equity curve mini-plot
-(objects), Drawdown monitor, Margin level gauge, Account age + growth,
+Profit-factor snapshot, Best/worst pair of the day,
+Drawdown monitor, Margin level gauge, Account age + growth,
 Commission summary, Swap accumulated viewer, Breakeven distance monitor,
 Time-in-trade timer, Stale-position alert (no movement), Partial-close history
 viewer, Order execution speed logger (local), Quote age monitor per symbol,
-Weekend gap risk viewer, Broker time vs GMT converter, Trading-day progress
+Weekend gap risk viewer, Trading-day progress
 bar, Market open/close countdown, Holiday market hours viewer,
 Session P/L per session (manual notes), R:R of open positions monitor,
 Distance-to-TP/SL monitor (read-only), Free margin stress tester (math only).
@@ -84,9 +130,8 @@ Distance-to-TP/SL monitor (read-only), Free margin stress tester (math only).
 
 Compounding projection, Recovery factor calculator, Kelly fraction calculator
 (math only), Break-even price adjuster, Partial close lot splitter, Trailing
-stop distance planner, ATR-based stop planner (raw ATR, no QNE math), Pivot
-point calculator (classic), Camarilla calculator, Fibonacci retracement
-helper, Fibonacci extension helper, Value-at-risk estimate (raw vol),
+stop distance planner, ATR-based stop planner (raw ATR, no QNE math),
+Camarilla calculator, Fibonacci extension helper, Value-at-risk estimate (raw vol),
 Volatility percentile calculator, Average daily range planner, Swap cost
 projector (7-day), Overnight hold cost compare, Lot ladder table,
 Position scaling planner, Martingale risk visualizer (warning only),
@@ -105,7 +150,7 @@ buttons, Quick horizontal line tool, Quick vertical line tool, Quick box tool,
 Quick fib tool, Line cleaner by age, Label repositioner, Zoom presets,
 Price scale presets, Chart in window manager, Multi-chart theme sync,
 Chart profile switcher, Auto-scroll timer, Pause/step review toolbar,
-Candle-by-candle review helper, Grid overlay generator, Quadrant price/time
+Candle-by-candle review helper, Quadrant price/time
 grid, Median line starter tool, Pitchfork helper, Volume by price histogram
 (raw ticks), Tick speedometer, Bar speed meter (bars per minute),
 Chart activity heatmap.
@@ -113,7 +158,7 @@ Chart activity heatmap.
 ### E. Data / export / documentation - target 30
 
 History export per symbol, Multi-symbol OHLC export, Tick count export,
-Spread log to CSV, Equity log to CSV, Position snapshot export, Orders
+Equity log to CSV, Position snapshot export, Orders
 journal export, Alert log export, Indicator values snapshot export
 (standard indicators only), Timeframe coverage report, Data quality report
 (gaps/holes), Symbol list export, Market Watch export, Broker specs bundle
